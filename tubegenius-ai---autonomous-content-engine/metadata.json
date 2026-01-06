@@ -1,0 +1,8 @@
+{
+  "name": "TubeGenius AI - Autonomous Content Engine",
+  "description": "A comprehensive end-to-end YouTube automation dashboard that identifies trends, manages creative strategies, and orchestrates the complete video lifecycle using Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
